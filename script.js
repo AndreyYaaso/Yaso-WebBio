@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initProjectsSlider();
     initTechSlider();
     initParticles();
-    loadGitHubAvatar('wsqxdd');
+    loadGitHubAvatar('AndreyYaaso');
 });
 
 function loadGitHubAvatar(username) {
